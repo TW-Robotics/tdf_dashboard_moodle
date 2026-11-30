@@ -6,6 +6,10 @@
 – Context types where this role may be assigned: Activity module
 – Allow: mod/data:view, mod/data:viewentry, mod/data:writeentry, mod/data:manageentries, moodle/role:assign
 
-Under "Allow role assignments":
+Under "Allow role assignments":+ m
 – "Station supervisor" may assign "Station booker"
 – "Teacher" (editing teacher) may assign "Station supervisor" and "Station booker"
+
+
+studentin6
+1q2w3
