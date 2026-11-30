@@ -24,30 +24,29 @@ You can only book a robot or station after you have been added to it. Some robot
 
 You manage the whole system and see and book everything.
 
-### 1.1 Add a Supervisor / Student
-1. Open **Station access** (or **👥 Manage access** on a booking page).
-2. Click **+ Add supervisor or student**.
+### 1.1 Make someone a Tutor
+1. In the course, open **Participants**.
+2. Find the person and click the **pencil** in the **Roles** column.
+3. Add the role **Tutor** and save.
 
-    <img src="./assets/leader_1.png" alt="add supervisor" width="700"/>
+### 1.2 Put a Tutor in charge of a robot or station
+Every robot and station has its own Moodle group, named **"Robot: …"** or **"Station: …"**.
+1. Find the person and click the **pencil** in the **Groups** column.
+2. Select the **Robot: XXX** or **Station: XXX** to assign the tutors to those robots or stations
+
+The Tutor now sees that robot/station and the **👥 Manage access** button on the booking pages.
+ 
+> **Robots that belong to a station** use the station's group – e.g. a Tutor in **Station: 3D Printing Farm** is also in charge of *Wittmann W818-2058*. The group description says which robot belongs to the station.
+ 
+### 1.3 Remove a Tutor
+Same page (**Groups** → select the group → **Add/remove users**) → select the Tutor on the left → **Remove**.
+Students that this Tutor added to that robot/station no longer count. If someone else takes over, they add the students again.
+
+### 1.4 Give the Full Access
+If you want to give the full access of Booking all the robots and stations, add the participant to Group -> **Lab Leaders**
 
 
-3. **Station:** choose the robot or station. They are grouped into *Stations* and *Robots*.
-4. **Person:** type part of the name and **click the person in the list**.
-5. **Role:** **Supervisor**.
-6. Click **Save**. The supervisor can now add their own students.
-
-    <img src="./assets/leader_2.png" alt="role" width="300"/>
-
-
-You can also add **students** anywhere yourself, using the same steps with Role: Student.
-
-### 1.2 Remove a supervisor
-Click **🗑 Remove** next to the supervisor. Students they added stop counting for that robot/station. Re-add them under the new supervisor if needed.
-
-### 1.3 Check what others see
-If the preview switch is on, use **View as** on the Station access page. Type a name to see the page as that supervisor or student. Switch back with **Stop preview**.
-
-### 1.4 Good to know
+### 1.5 Good to know
 - Only entries written by the right person count:
   - a Supervisor entry only if the **Leader** added it;
   - a Student entry only if the **Leader** or **that station's supervisor** added it.
